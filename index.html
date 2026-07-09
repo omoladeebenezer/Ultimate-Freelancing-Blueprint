@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Ultimate Freelancing Blueprint</title>
+
+<!-- ================================================================
+     FACEBOOK PIXEL — EDIT HERE (replace YOUR_PIXEL_ID_HERE, 2 spots)
+     ================================================================ -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'YOUR_PIXEL_ID_HERE');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"
+/></noscript>
+<!-- ================= END FACEBOOK PIXEL ================= -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --black:#0a0a0f;
+    --black-2:#141018;
+    --purple:#5b0fb3;
+    --purple-2:#8b1fd4;
+    --yellow:#ffcc00;
+    --yellow-2:#ffe066;
+    --white:#ffffff;
+    --off-white:#eee7f7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:100%;overflow-x:hidden;}
+  body{
+    font-family:'Poppins',sans-serif;
+    background:
+      radial-gradient(circle at 15% 0%, rgba(139,31,212,0.35), transparent 55%),
+      radial-gradient(circle at 85% 100%, rgba(91,15,179,0.30), transparent 55%),
+      linear-gradient(180deg, var(--black) 0%, var(--black-2) 60%, var(--black) 100%);
+    color:var(--white);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+  }
+  .wrap{
+    width:100%;
+    max-width:560px;
+    padding:0 22px 40px;
+    position:relative;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding-top:38px;
+    text-align:center;
+  }
+  .badge{
+    display:inline-block;
+    background:var(--yellow);
+    color:var(--black);
+    font-family:'Poppins',sans-serif;
+    font-weight:900;
+    font-size:12.5px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    padding:9px 20px;
+    border:3px solid var(--black);
+    transform:skewX(-8deg);
+    box-shadow:5px 5px 0 var(--purple-2);
+  }
+  .badge span{display:inline-block;transform:skewX(8deg);}
+
+  h1{
+    font-family:'Playfair Display',serif;
+    font-weight:900;
+    font-size:clamp(2.1rem, 8vw, 3.1rem);
+    line-height:1.12;
+    margin:22px 0 16px;
+    color:var(--white);
+    letter-spacing:0.3px;
+  }
+  h1 .hl{
+    background:linear-gradient(100deg, var(--yellow) 0%, var(--yellow-2) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    font-style:italic;
+  }
+
+  .subhead{
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    font-size:16.5px;
+    line-height:1.6;
+    color:var(--off-white);
+    max-width:460px;
+    margin:0 auto 30px;
+  }
+  .subhead b{color:var(--yellow-2);font-weight:800;}
+
+  /* ---------- CTA BUTTON (only one on the page) ---------- */
+  .cta-btn{
+    display:block;
+    width:100%;
+    max-width:420px;
+    margin:0 auto;
+    background:var(--yellow);
+    color:var(--black);
+    font-family:'Poppins',sans-serif;
+    font-weight:900;
+    font-size:19px;
+    text-transform:uppercase;
+    letter-spacing:0.6px;
+    text-align:center;
+    text-decoration:none;
+    padding:20px 18px;
+    border:3px solid var(--black);
+    box-shadow:8px 8px 0 var(--purple-2);
+    cursor:pointer;
+    transition:transform .12s ease, box-shadow .12s ease;
+    animation:pulse 2.1s ease-in-out infinite;
+  }
+  .cta-btn:hover{
+    transform:translate(4px,4px);
+    box-shadow:4px 4px 0 var(--purple-2);
+  }
+  .cta-btn:active{
+    transform:translate(8px,8px);
+    box-shadow:0 0 0 var(--purple-2);
+  }
+  @keyframes pulse{
+    0%,100%{box-shadow:8px 8px 0 var(--purple-2);}
+    50%{box-shadow:8px 8px 0 var(--yellow-2), 0 0 26px rgba(255,204,0,0.55);}
+  }
+  .cta-sub{
+    text-align:center;
+    font-size:12.5px;
+    font-weight:700;
+    color:#b7a7d6;
+    margin-top:12px;
+    letter-spacing:0.3px;
+  }
+
+  /* ---------- ANGLED DIVIDER ---------- */
+  .divider{
+    height:46px;
+    margin:40px -22px 0;
+    background:linear-gradient(120deg, var(--purple) 0%, var(--purple-2) 100%);
+    clip-path:polygon(0 100%, 100% 0, 100% 100%);
+  }
+  .divider-fill{
+    background:linear-gradient(180deg, var(--purple-2) 0%, rgba(91,15,179,0.15) 100%);
+    margin:0 -22px;
+    padding:34px 22px 10px;
+  }
+
+  /* ---------- TEASER LIST ---------- */
+  .section-title{
+    font-family:'Playfair Display',serif;
+    font-weight:800;
+    font-style:italic;
+    font-size:22px;
+    text-align:center;
+    color:var(--yellow-2);
+    margin-bottom:22px;
+  }
+  .teaser{
+    background:rgba(10,10,15,0.55);
+    border:2px solid var(--purple-2);
+    border-left:7px solid var(--yellow);
+    clip-path:polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+    padding:16px 18px;
+    margin-bottom:14px;
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+  }
+  .teaser .num{
+    font-family:'Playfair Display',serif;
+    font-weight:900;
+    font-size:26px;
+    color:var(--yellow);
+    line-height:1;
+    flex-shrink:0;
+  }
+  .teaser p{
+    font-weight:700;
+    font-size:15px;
+    line-height:1.5;
+    color:var(--white);
+  }
+  .teaser p em{color:var(--yellow-2);font-style:normal;font-weight:800;}
+
+  /* ---------- TRUST BAR ---------- */
+  .trust{
+    text-align:center;
+    margin:30px 0 6px;
+    font-weight:800;
+    font-size:13.5px;
+    letter-spacing:0.4px;
+    color:var(--off-white);
+    text-transform:uppercase;
+  }
+  .trust span{color:var(--yellow);}
+
+  /* ---------- BEGINNER FRIENDLY (placed just above copyright) ---------- */
+  .beginner-box{
+    margin:44px 0 26px;
+    padding:26px 22px;
+    text-align:center;
+    background:linear-gradient(135deg, rgba(139,31,212,0.28), rgba(255,204,0,0.10));
+    border:3px solid var(--yellow);
+    clip-path:polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+  }
+  .beginner-box h3{
+    font-family:'Playfair Display',serif;
+    font-weight:900;
+    font-style:italic;
+    font-size:21px;
+    color:var(--yellow-2);
+    margin-bottom:10px;
+  }
+  .beginner-box p{
+    font-weight:600;
+    font-size:14.5px;
+    line-height:1.6;
+    color:var(--off-white);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    text-align:center;
+    padding-top:14px;
+    border-top:2px solid rgba(255,255,255,0.12);
+  }
+  footer p{
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:0.4px;
+    color:#8a7fa8;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="badge"><span>⚡ Free Access Closing Soon</span></div>
+    <h1>The Ultimate <span class="hl">Freelancing</span> Blueprint</h1>
+    <p class="subhead">
+      The exact <b>step-by-step system</b> ordinary people are using right now to land paying clients online — no experience, no guesswork, no wasted years. Tap below and I'll walk you through it myself.
+    </p>
+
+    <!-- ============ SINGLE CTA BUTTON ============ -->
+    <button class="cta-btn" id="waBtn" onclick="openWhatsApp()">Click Here to Continue</button>
+    <p class="cta-sub">📲 Opens a direct chat on WhatsApp — takes 10 seconds</p>
+  </div>
+
+  <div class="divider"></div>
+  <div class="divider-fill">
+    <p class="section-title">What You're About To Discover</p>
+
+    <div class="teaser">
+      <div class="num">01</div>
+      <p>The <em>3-step client-getting method</em> most beginners never hear about — no portfolio, no connections needed.</p>
+    </div>
+    <div class="teaser">
+      <div class="num">02</div>
+      <p>How complete beginners are landing <em>their first paid gig</em> in days, not months.</p>
+    </div>
+    <div class="teaser">
+      <div class="num">03</div>
+      <p>The exact blueprint used to go from <em>zero to consistent income</em> working from a phone or laptop.</p>
+    </div>
+
+    <p class="trust">Join <span>hundreds</span> already inside the blueprint</p>
+  </div>
+
+  <!-- ============ BEGINNER FRIENDLY — kept just above copyright ============ -->
+  <div class="beginner-box">
+    <h3>100% Beginner Friendly</h3>
+    <p>No prior experience. No fluff. Just a clear, proven system anyone can follow — starting today.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 The Ultimate Freelancing Blueprint. All rights reserved.</p>
+  </footer>
+
+</div>
+
+<script>
+  // ================================================================
+  // EDIT HERE: your WhatsApp number (country code, digits only)
+  // ================================================================
+  var WHATSAPP_NUMBER = "2349135884839";
+  var WHATSAPP_MESSAGE = "Hi! I just saw The Ultimate Freelancing Blueprint and I want to know more 🚀";
+
+  function openWhatsApp(){
+    if (typeof fbq === 'function') { fbq('track', 'Lead'); }
+    var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(WHATSAPP_MESSAGE);
+    window.open(url, '_blank');
+  }
+</script>
+</body>
+</html>
